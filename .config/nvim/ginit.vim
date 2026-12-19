@@ -4,7 +4,7 @@ set mouse=a
 " Set Editor Font
 if exists(':GuiFont')
     " Use GuiFont! to ignore font errors
-    GuiFont AtkynsonMono\ Nerd\ Font\ Mono:h13
+    GuiFont! AtkynsonMono\ Nerd\ Font\ Mono:h13
 endif
 
 " Disable GUI Tabline
