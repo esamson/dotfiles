@@ -3,6 +3,10 @@ dnf = { repos = [
   "copr.fedorainfracloud.org/dejan/lazygit",
 ], packages = [
   "metapac",
+  # Enable Cloudflare's RPM repo before the first metapac sync:
+  # sudo dnf config-manager addrepo --from-repofile=https://pkg.cloudflare.com/cloudflared.repo
+  # Metapac's DNF repos list supports COPR only.
+  "cloudflared",
   "tmux",
   "wl-clipboard",
   "kdiff3",
